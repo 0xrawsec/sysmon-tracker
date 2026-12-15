@@ -1,10 +1,10 @@
 {
   "FileDescription": "System activity monitor",
-  "FileVersion": "15.30.0.0",
+  "FileVersion": "15.31.0.0",
   "InternalName": "System Monitor",
   "LegalCopyright": "By Mark Russinovich and Thomas Garnier, Copyright (C) 2014-2026 Microsoft Corporation",
   "OriginalFilename": "sysmon64.exe",
-  "ProductVersion": "15.3",
+  "ProductVersion": "15.31",
   "CompanyName": "Sysinternals - www.sysinternals.com",
   "ProductName": "Sysinternals Sysmon"
 }
